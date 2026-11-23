@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Repository architecture documentation" version="26.0.0" type="device">
+  <diagram id="logical" name="01 · 逻辑分层">
+    <mxGraphModel dx="1600" dy="1094" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1094" math="0" shadow="0" background="#FFFFFF" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="accent" value="" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=0;strokeColor=none;fillColor=#087F8C;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="40" width="7" height="70" />
+        </mxCell>
+        <mxCell id="title" value="订货宝供应商 H5 · 逻辑分层" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=34;fontColor=#142A46;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="74" y="31" width="1290" height="58" />
+        </mxCell>
+        <mxCell id="status" value="源码现状 / 01" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=right;verticalAlign=middle;fontSize=16;fontColor=#245FA8;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1370" y="41" width="180" height="31" />
+        </mxCell>
+        <mxCell id="scope" value="Vue 3 / Vant 移动网页：配货汇总、数量回填、补货与结算" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=17;fontColor=#52637A;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="76" y="94" width="1470" height="31" />
+        </mxCell>
+        <mxCell id="baseline" value="15811079534/dinghuo-h5  ·  main @ f550468  ·  2026-11-23" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=15;fontColor=#52637A;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="76" y="134" width="1470" height="28" />
+        </mxCell>
+        <mxCell id="layer0" value="" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=8;fillColor=#F0F6FD;strokeColor=#CEDDEE;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="202" width="1280" height="166" />
+        </mxCell>
+        <mxCell id="layer0-num" value="01 / LAYER" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=16;fontColor=#087F8C;fontStyle=1;spacing=0;" vertex="1" parent="layer0">
+          <mxGeometry as="geometry" x="20" y="14" width="190" height="27" />
+        </mxCell>
+        <mxCell id="layer0-title" value="供应商页面" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=23;fontColor=#142A46;fontStyle=1;spacing=0;" vertex="1" parent="layer0">
+          <mxGeometry as="geometry" x="20" y="45" width="190" height="62" />
+        </mxCell>
+        <mxCell id="layer0-sub" value="移动浏览器" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=15;fontColor=#52637A;fontStyle=0;spacing=0;" vertex="1" parent="layer0">
+          <mxGeometry as="geometry" x="20" y="111" width="190" height="38" />
+        </mxCell>
+        <mxCell id="layer0-node0" value="&lt;b&gt;配货与补货&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:18px&quot; color=&quot;#52637A&quot;&gt;汇总 · 数量回填 · 补货记录&lt;/font&gt;" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#CEDDEE;strokeWidth=1.3;align=center;verticalAlign=middle;spacing=12;fontSize=21;" vertex="1" parent="layer0">
+          <mxGeometry as="geometry" x="236.0" y="27" width="503.0" height="94" />
+        </mxCell>
+        <mxCell id="layer0-node1" value="&lt;b&gt;结算与账户&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:18px&quot; color=&quot;#52637A&quot;&gt;结算清单 · 个人资料 · 登录&lt;/font&gt;" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#CEDDEE;strokeWidth=1.3;align=center;verticalAlign=middle;spacing=12;fontSize=21;" vertex="1" parent="layer0">
+          <mxGeometry as="geometry" x="757.0" y="27" width="503.0" height="94" />
+        </mxCell>
+        <mxCell id="layer1" value="" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=8;fillColor=#EFFAF8;strokeColor=#C7E4DF;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="400" width="1280" height="166" />
+        </mxCell>
+        <mxCell id="layer1-num" value="02 / LAYER" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=16;fontColor=#087F8C;fontStyle=1;spacing=0;" vertex="1" parent="layer1">
+          <mxGeometry as="geometry" x="20" y="14" width="190" height="27" />
+        </mxCell>
+        <mxCell id="layer1-title" value="界面与会话" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=23;fontColor=#142A46;fontStyle=1;spacing=0;" vertex="1" parent="layer1">
+          <mxGeometry as="geometry" x="20" y="45" width="190" height="62" />
+        </mxCell>
+        <mxCell id="layer1-sub" value="Vue Router / Pinia / Vant" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=15;fontColor=#52637A;fontStyle=0;spacing=0;" vertex="1" parent="layer1">
+          <mxGeometry as="geometry" x="20" y="111" width="190" height="38" />
+        </mxCell>
+        <mxCell id="layer1-node0" value="&lt;b&gt;页面路由&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:18px&quot; color=&quot;#52637A&quot;&gt;按 requireAuth 检查 token&lt;/font&gt;" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#C7E4DF;strokeWidth=1.3;align=center;verticalAlign=middle;spacing=12;fontSize=21;" vertex="1" parent="layer1">
+          <mxGeometry as="geometry" x="236.0" y="27" width="503.0" height="94" />
+        </mxCell>
+        <mxCell id="layer1-node1" value="&lt;b&gt;用户 Store&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:18px&quot; color=&quot;#52637A&quot;&gt;登录状态 · 退出清理&lt;/font&gt;" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#C7E4DF;strokeWidth=1.3;align=center;verticalAlign=middle;spacing=12;fontSize=21;" vertex="1" parent="layer1">
+          <mxGeometry as="geometry" x="757.0" y="27" width="503.0" height="94" />
+        </mxCell>
+        <mxCell id="layer-edge1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#7187A2;strokeWidth=2;fontFamily=Noto Sans CJK SC;fontColor=#7187A2;fontSize=15;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" source="layer0" target="layer1" parent="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="layer2" value="" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=8;fillColor=#F6F3FC;strokeColor=#DED4EC;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="598" width="1280" height="166" />
+        </mxCell>
+        <mxCell id="layer2-num" value="03 / LAYER" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=16;fontColor=#087F8C;fontStyle=1;spacing=0;" vertex="1" parent="layer2">
+          <mxGeometry as="geometry" x="20" y="14" width="190" height="27" />
+        </mxCell>
+        <mxCell id="layer2-title" value="API 调用" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=23;fontColor=#142A46;fontStyle=1;spacing=0;" vertex="1" parent="layer2">
+          <mxGeometry as="geometry" x="20" y="45" width="190" height="62" />
+        </mxCell>
+        <mxCell id="layer2-sub" value="Axios /api/supplier" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=15;fontColor=#52637A;fontStyle=0;spacing=0;" vertex="1" parent="layer2">
+          <mxGeometry as="geometry" x="20" y="111" width="190" height="38" />
+        </mxCell>
+        <mxCell id="layer2-node0" value="&lt;b&gt;supplier API&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:18px&quot; color=&quot;#52637A&quot;&gt;登录 · 查询 · 回填 · 导出&lt;/font&gt;" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#DED4EC;strokeWidth=1.3;align=center;verticalAlign=middle;spacing=12;fontSize=21;" vertex="1" parent="layer2">
+          <mxGeometry as="geometry" x="236.0" y="27" width="503.0" height="94" />
+        </mxCell>
+        <mxCell id="layer2-node1" value="&lt;b&gt;响应处理&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:18px&quot; color=&quot;#52637A&quot;&gt;业务 code · Blob · 失效跳转&lt;/font&gt;" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#DED4EC;strokeWidth=1.3;align=center;verticalAlign=middle;spacing=12;fontSize=21;" vertex="1" parent="layer2">
+          <mxGeometry as="geometry" x="757.0" y="27" width="503.0" height="94" />
+        </mxCell>
+        <mxCell id="layer-edge2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#7187A2;strokeWidth=2;fontFamily=Noto Sans CJK SC;fontColor=#7187A2;fontSize=15;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" source="layer1" target="layer2" parent="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="crosscut" value="" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=8;fillColor=#F7F9FC;strokeColor=#D7E0EA;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1352" y="202" width="200" height="562" />
+        </mxCell>
+        <mxCell id="cross-title" value="横向能力" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;fontSize=22;fontColor=#142A46;fontStyle=1;spacing=0;" vertex="1" parent="crosscut">
+          <mxGeometry as="geometry" x="15" y="18" width="170" height="40" />
+        </mxCell>
+        <mxCell id="cross0" value="&lt;b&gt;供应商会话&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:18px&quot; color=&quot;#52637A&quot;&gt;supplier_token&lt;/font&gt;" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#CDD8E6;strokeWidth=1.3;align=center;verticalAlign=middle;spacing=12;fontSize=20;" vertex="1" parent="crosscut">
+          <mxGeometry as="geometry" x="14" y="80" width="172" height="112" />
+        </mxCell>
+        <mxCell id="cross1" value="&lt;b&gt;构建路径&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:18px&quot; color=&quot;#52637A&quot;&gt;Vite base 为 /H5/&lt;/font&gt;" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#CDD8E6;strokeWidth=1.3;align=center;verticalAlign=middle;spacing=12;fontSize=20;" vertex="1" parent="crosscut">
+          <mxGeometry as="geometry" x="14" y="218" width="172" height="112" />
+        </mxCell>
+        <mxCell id="resources" value="" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=8;fillColor=#F8FAFC;strokeColor=#D7E0EA;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="804" width="1504" height="152" />
+        </mxCell>
+        <mxCell id="res-title" value="运行资源与外部依赖" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=18;fontColor=#52637A;fontStyle=0;spacing=0;" vertex="1" parent="resources">
+          <mxGeometry as="geometry" x="18" y="12" width="1466" height="28" />
+        </mxCell>
+        <mxCell id="resource0" value="&lt;b&gt;外部供应商 API&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:18px&quot; color=&quot;#52637A&quot;&gt;业务与导出响应&lt;/font&gt;" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#CDD8E6;strokeWidth=1.3;align=center;verticalAlign=middle;spacing=12;fontSize=20;" vertex="1" parent="resources">
+          <mxGeometry as="geometry" x="18.0" y="53" width="725.0" height="80" />
+        </mxCell>
+        <mxCell id="resource1" value="&lt;b&gt;localStorage&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:18px&quot; color=&quot;#52637A&quot;&gt;供应商 token / user&lt;/font&gt;" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#CDD8E6;strokeWidth=1.3;align=center;verticalAlign=middle;spacing=12;fontSize=20;" vertex="1" parent="resources">
+          <mxGeometry as="geometry" x="761.0" y="53" width="725.0" height="80" />
+        </mxCell>
+        <mxCell id="note0" value="此仓库是移动网页，不是原生 App 或小程序。" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=16;fontColor=#52637A;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="991" width="1504" height="29" />
+        </mxCell>
+        <mxCell id="note1" value="后端与数据库不在当前仓库。" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=16;fontColor=#52637A;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="1023" width="1504" height="29" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="runtime" name="02 · 核心运行结构">
+    <mxGraphModel dx="1600" dy="938" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="938" math="0" shadow="0" background="#FFFFFF" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="accent" value="" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=0;strokeColor=none;fillColor=#087F8C;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="40" width="7" height="70" />
+        </mxCell>
+        <mxCell id="title" value="订货宝供应商 H5 · 核心运行结构" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=34;fontColor=#142A46;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="74" y="31" width="1290" height="58" />
+        </mxCell>
+        <mxCell id="status" value="源码现状 / 02" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=right;verticalAlign=middle;fontSize=16;fontColor=#245FA8;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1370" y="41" width="180" height="31" />
+        </mxCell>
+        <mxCell id="scope" value="Vue 3 / Vant 移动网页：配货汇总、数量回填、补货与结算" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=17;fontColor=#52637A;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="76" y="94" width="1470" height="31" />
+        </mxCell>
+        <mxCell id="baseline" value="15811079534/dinghuo-h5  ·  main @ f550468  ·  2026-11-23" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=15;fontColor=#52637A;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="76" y="134" width="1470" height="28" />
+        </mxCell>
+        <mxCell id="system" value="" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=8;fillColor=#F8FBFE;strokeColor=#A9BBD0;strokeWidth=1.4;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="430" y="193" width="324" height="542" />
+        </mxCell>
+        <mxCell id="system-title" value="本仓库系统边界" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=18;fontColor=#52637A;fontStyle=1;spacing=0;" vertex="1" parent="system">
+          <mxGeometry as="geometry" x="15" y="8" width="294" height="30" />
+        </mxCell>
+        <mxCell id="user" value="&lt;b&gt;使用者&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:16px&quot; color=&quot;#52637A&quot;&gt;浏览器&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:18px&quot; color=&quot;#52637A&quot;&gt;浏览与提交业务操作&lt;/font&gt;" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=12;fillColor=#EEF1F5;strokeColor=#BFC9D6;strokeWidth=1.3;align=center;verticalAlign=middle;spacing=12;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="72" y="250" width="280" height="170" />
+        </mxCell>
+        <mxCell id="web" value="&lt;b&gt;供应商 H5&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:16px&quot; color=&quot;#52637A&quot;&gt;Vue 3 / Vant&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:18px&quot; color=&quot;#52637A&quot;&gt;页面 · 请求 · 状态&lt;/font&gt;" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=12;fillColor=#EBF3FD;strokeColor=#91B4DF;strokeWidth=1.3;align=center;verticalAlign=middle;spacing=12;fontSize=22;" vertex="1" parent="system">
+          <mxGeometry as="geometry" x="22" y="57" width="280" height="170" />
+        </mxCell>
+        <mxCell id="api" value="&lt;b&gt;业务 API&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:16px&quot; color=&quot;#52637A&quot;&gt;仓库外服务&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:18px&quot; color=&quot;#52637A&quot;&gt;/api/supplier/*&lt;/font&gt;" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=12;fillColor=#EEF1F5;strokeColor=#BFC9D6;strokeWidth=1.3;align=center;verticalAlign=middle;spacing=12;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="832" y="250" width="280" height="170" />
+        </mxCell>
+        <mxCell id="storage" value="&lt;b&gt;浏览器存储&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:16px&quot; color=&quot;#52637A&quot;&gt;localStorage&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:18px&quot; color=&quot;#52637A&quot;&gt;supplier_token / user&lt;/font&gt;" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;rounded=1;arcSize=12;fillColor=#EAF7F4;strokeColor=#86BFB4;strokeWidth=1.3;align=center;verticalAlign=middle;spacing=12;fontSize=22;" vertex="1" parent="system">
+          <mxGeometry as="geometry" x="22" y="347" width="280" height="170" />
+        </mxCell>
+        <mxCell id="user-web" value="交互" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#245FA8;strokeWidth=2;fontFamily=Noto Sans CJK SC;fontColor=#245FA8;fontSize=16;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" source="user" target="web" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0.0" y="-24.92" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="web-api" value="HTTP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#245FA8;strokeWidth=2;fontFamily=Noto Sans CJK SC;fontColor=#245FA8;fontSize=16;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" source="web" target="api" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0.0" y="-24.92" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="web-store" value="登录状态" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#245FA8;strokeWidth=2;fontFamily=Noto Sans CJK SC;fontColor=#245FA8;fontSize=16;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" source="web" target="storage" parent="system">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="-51.0" y="0.0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" value="图例：蓝色 = 应用单元　绿色 = 数据资源　灰色 = 外部角色/系统　虚线 = 异步交互" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=16;fontColor=#52637A;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="775" width="1504" height="30" />
+        </mxCell>
+        <mxCell id="note0" value="供应商 API 为仓库外系统；未展开数据库或后端技术。" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=16;fontColor=#52637A;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="817" width="1504" height="30" />
+        </mxCell>
+        <mxCell id="note1" value="构建基址与 Router history 配置不同，部署时需核实子路径行为。" style="html=1;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontColor=#142A46;fontSize=20;text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontSize=16;fontColor=#52637A;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="48" y="851" width="1504" height="30" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
